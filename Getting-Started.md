@@ -4,11 +4,12 @@ As you may see, when you added the bot, nothing's happened, or that you need to 
 
 ### In order for members to verify themselves, you'll want to run these two commands:
 
+For setting the verification key (see Verification):
 - /setdata verify-key (your chosen word here)
-See verification wiki for more information
 
+For setting the member's role:
 - /setdata member-role (@Role)
-This sets the member role for verification.
+
 
 ### In order for the bot to have any sort of logging (punishments, chat events, or join/leave), you'll want to run these:
 
